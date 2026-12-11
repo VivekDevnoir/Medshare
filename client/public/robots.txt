@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# MedShare is a demonstration medicine-redistribution platform.
